@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="To-Do List : ajoutez, terminez et supprimez vos tâches. Elles sont sauvegardées dans le navigateur.">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <nav aria-label="Navigation">
+      <a class="retour-accueil" href="../index.html">← Retour à l’accueil</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Mes tâches</h1>
+    <form id="formulaire">
+      <label for="saisie">Nouvelle tâche</label>
+      <input id="saisie" type="text" autocomplete="off">
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="erreur" role="alert"></p>
+
+    <section class="filtres" aria-label="Filtrer les tâches">
+      <button type="button" data-filtre="toutes" aria-pressed="true">Toutes</button>
+      <button type="button" data-filtre="actives" aria-pressed="false">Actives</button>
+      <button type="button" data-filtre="terminees" aria-pressed="false">Terminées</button>
+    </section>
+
+    <ul id="liste"></ul>
+    <p id="compteur" aria-live="polite"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

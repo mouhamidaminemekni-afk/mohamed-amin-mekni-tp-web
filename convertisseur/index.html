@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Convertisseur d’unités : longueur, masse et température, avec inversion des unités.">
+  <title>Convertisseur d’unités</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <nav aria-label="Navigation">
+      <a class="retour-accueil" href="../index.html">← Retour à l’accueil</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Convertisseur d’unités</h1>
+    <label for="categorie">Catégorie</label>
+    <select id="categorie">
+      <option value="longueur">Longueur</option>
+      <option value="masse">Masse</option>
+      <option value="temperature">Température</option>
+    </select>
+    <label for="valeur">Valeur à convertir</label>
+    <input id="valeur" type="text" inputmode="decimal" value="1">
+    <label for="depart">De</label>
+    <select id="depart"></select>
+    <button id="inverser" type="button">⇅ Inverser les unités</button>
+    <label for="arrivee">Vers</label>
+    <select id="arrivee"></select>
+    <p id="resultat" aria-live="polite"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
