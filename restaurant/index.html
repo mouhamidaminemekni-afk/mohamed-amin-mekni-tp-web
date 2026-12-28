@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dar El Warda : restaurant tunisien à La Manouba. Découvrez la carte, les horaires et réservez une table en ligne.">
+  <title>Dar El Warda – Restaurant tunisien à La Manouba</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="#accueil">Dar El Warda</a>
+    <a class="retour-accueil" href="../index.html">← Retour à l’accueil</a>
+    <button class="bouton-menu" id="bouton-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">☰ Menu</button>
+    <nav class="navigation" id="menu-principal" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="accueil" id="accueil" aria-labelledby="titre-accueil">
+      <h1 id="titre-accueil">Saveurs tunisiennes, faites maison</h1>
+      <p class="accueil__description">Bienvenue chez Dar El Warda, une table familiale à La Manouba. Des plats généreux, des produits frais et une ambiance chaleureuse pour vos repas en famille ou entre amis.</p>
+      <a class="bouton" href="#reservation">Réserver une table</a>
+      <img class="accueil__image" src="images/interieur.svg" alt="Salle du restaurant Dar El Warda avec ses tables et ses lampes chaudes" width="600" height="400">
+    </section>
+
+    <section class="section" id="carte" aria-labelledby="titre-carte">
+      <h2 id="titre-carte">La carte</h2>
+      <p class="section__intro">Des plats préparés chaque jour avec des produits frais et de saison. Les prix sont indiqués en dinars tunisiens (DT).</p>
+      <ul class="grille-plats">
+        <li>
+          <article class="plat">
+            <img class="plat__image" src="images/couscous.svg" alt="Couscous tunisien avec légumes, pois chiches et agneau" width="400" height="300">
+            <h3 class="plat__nom">Couscous tunisien</h3>
+            <p class="plat__description">Semoule fine, agneau fondant, légumes de saison et pois chiches.</p>
+            <p class="plat__prix">24 DT</p>
+          </article>
+        </li>
+        <li>
+          <article class="plat">
+            <img class="plat__image" src="images/brik.svg" alt="Brik à l’œuf croustillante servie avec un citron" width="400" height="300">
+            <h3 class="plat__nom">Brik à l’œuf</h3>
+            <p class="plat__description">Feuille de malsouka croustillante, œuf coulant, thon et persil frais.</p>
+            <p class="plat__prix">7 DT</p>
+          </article>
+        </li>
+        <li>
+          <article class="plat">
+            <img class="plat__image" src="images/merguez.svg" alt="Merguez grillées accompagnées de poivrons et de harissa" width="400" height="300">
+            <h3 class="plat__nom">Merguez grillées</h3>
+            <p class="plat__description">Merguez maison grillées au charbon, poivrons rôtis et harissa.</p>
+            <p class="plat__prix">16 DT</p>
+          </article>
+        </li>
+        <li>
+          <article class="plat">
+            <img class="plat__image" src="images/makroudh.svg" alt="Makroudh aux dattes avec du miel et un verre de thé à la menthe" width="400" height="300">
+            <h3 class="plat__nom">Makroudh &amp; thé à la menthe</h3>
+            <p class="plat__description">Dessert traditionnel aux dattes, miel de fleur d’oranger et thé à la menthe.</p>
+            <p class="plat__prix">8 DT</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section apropos" id="a-propos" aria-labelledby="titre-apropos">
+      <h2 id="titre-apropos">À propos</h2>
+      <p>Dar El Warda est un restaurant imaginé pour le TP de Programmation Web. La cuisine s’inspire des recettes transmises en famille : couscous du vendredi, brik dorée et pâtisseries au miel.</p>
+      <p>Tout est préparé sur place, avec des produits locaux. Notre salle vous accueille midi et soir, et nous proposons aussi des plats à emporter.</p>
+      <img class="apropos__image" src="images/interieur.svg" alt="Ambiance chaleureuse de la salle du restaurant Dar El Warda" width="600" height="400">
+    </section>
+
+    <section class="section" id="reservation" aria-labelledby="titre-reservation">
+      <h2 id="titre-reservation">Réserver une table</h2>
+      <p class="section__intro">Remplissez le formulaire : nous vous rappelons pour confirmer votre réservation.</p>
+      <form class="formulaire" id="formulaire-reservation" novalidate>
+        <p class="champ">
+          <label for="reservation-nom">Nom complet</label>
+          <input id="reservation-nom" name="nom" type="text" autocomplete="name" required aria-describedby="erreur-nom">
+          <span class="erreur" id="erreur-nom" role="alert"></span>
+        </p>
+        <p class="champ">
+          <label for="reservation-date">Date</label>
+          <input id="reservation-date" name="date" type="date" required aria-describedby="erreur-date">
+          <span class="erreur" id="erreur-date" role="alert"></span>
+        </p>
+        <p class="champ">
+          <label for="reservation-personnes">Nombre de personnes</label>
+          <input id="reservation-personnes" name="personnes" type="number" min="1" max="12" value="2" required aria-describedby="erreur-personnes">
+          <span class="erreur" id="erreur-personnes" role="alert"></span>
+        </p>
+        <p class="champ">
+          <label for="reservation-message">Message (facultatif)</label>
+          <textarea id="reservation-message" name="message" rows="3"></textarea>
+        </p>
+        <p>
+          <button class="bouton" type="submit">Confirmer la réservation</button>
+        </p>
+        <p class="confirmation" id="confirmation" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <section class="pied__bloc" aria-labelledby="titre-horaires">
+      <h2 id="titre-horaires">Horaires</h2>
+      <ul>
+        <li>Lundi – Vendredi : 12h00 – 23h00</li>
+        <li>Samedi – Dimanche : 12h00 – 00h00</li>
+      </ul>
+    </section>
+    <section class="pied__bloc" aria-labelledby="titre-coordonnees">
+      <h2 id="titre-coordonnees">Coordonnées</h2>
+      <address>
+        12, avenue Habib Bourguiba<br>
+        2010 La Manouba, Tunisie<br>
+        <a href="tel:+21671000000">+216&nbsp;71&nbsp;000&nbsp;000</a><br>
+        <a href="mailto:contact@darelwarda.tn">contact@darelwarda.tn</a>
+      </address>
+    </section>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
