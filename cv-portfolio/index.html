@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CV et portfolio de Mohamed Amin Mekni, étudiant en Licence en Économie Numérique à l’ESEN La Manouba.">
+  <title>Mohamed Amin Mekni – CV &amp; Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <nav class="navigation" aria-label="Navigation principale">
+      <a class="navigation__marque" href="#accueil">Mohamed Amin Mekni</a>
+      <ul class="navigation__liste">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="bascule-theme" class="bascule-theme" type="button" aria-pressed="false" aria-label="Activer le mode sombre">🌙 Mode sombre</button>
+      <a class="retour-accueil" href="../index.html">← Retour à l’accueil</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="presentation" id="accueil" aria-labelledby="titre-cv">
+      <img class="presentation__photo" src="images/photo.jpg" alt="Mohamed Amin Mekni debout dans une forêt de sapins enneigés" width="220" height="296">
+      <p class="presentation__salutation">Bonjour, je suis</p>
+      <h1 id="titre-cv">Mohamed Amin Mekni</h1>
+      <p class="presentation__role">Étudiant en Licence en Économie Numérique – ESEN La Manouba</p>
+      <p class="presentation__texte">Passionné par le développement web front-end, je crée des interfaces simples, accessibles et adaptées à tous les écrans. Ce portfolio présente mon parcours et les projets réalisés pendant le TP de Programmation Web.</p>
+      <p><a class="bouton" href="#contact">Me contacter</a></p>
+    </section>
+
+    <section class="section" id="formation" aria-labelledby="titre-formation">
+      <h2 id="titre-formation">Formation</h2>
+      <ol class="chronologie">
+        <li>
+          <article class="carte">
+            <p class="carte__date">2026 – 2027</p>
+            <h3>Licence en Économie Numérique</h3>
+            <p>ESEN – La Manouba. En cours : programmation web, bases de données et économie numérique.</p>
+          </article>
+        </li>
+        <li>
+          <article class="carte">
+            <p class="carte__date">2025 – 2026</p>
+            <h3>Baccalauréat en Sciences de l’informatique</h3>
+            <p>Lycée à La Manouba. Mention Bien.</p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="experiences" aria-labelledby="titre-experiences">
+      <h2 id="titre-experiences">Expériences &amp; stages</h2>
+      <ol class="chronologie">
+        <li>
+          <article class="carte">
+            <p class="carte__date">Été 2026</p>
+            <h3>Stage d’initiation – développement web</h3>
+            <p>Stage d’un mois : découverte du cycle de vie d’un site, intégration de pages HTML/CSS et correction de petits bugs.</p>
+          </article>
+        </li>
+        <li>
+          <article class="carte">
+            <p class="carte__date">2025 – 2026</p>
+            <h3>Projets académiques en équipe</h3>
+            <p>Réalisation de mini-projets en groupe : répartition des tâches, versionnement avec Git et présentation des résultats.</p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="competences" aria-labelledby="titre-competences">
+      <h2 id="titre-competences">Compétences</h2>
+      <ul class="competences">
+        <li class="competence">
+          <span class="competence__nom">HTML5 sémantique <span class="competence__niveau">90 %</span></span>
+          <span class="jauge" aria-hidden="true">
+            <span class="jauge__remplissage niveau-90"></span>
+          </span>
+        </li>
+        <li class="competence">
+          <span class="competence__nom">CSS3 (Flexbox, Grid) <span class="competence__niveau">85 %</span></span>
+          <span class="jauge" aria-hidden="true">
+            <span class="jauge__remplissage niveau-85"></span>
+          </span>
+        </li>
+        <li class="competence">
+          <span class="competence__nom">JavaScript (DOM, événements) <span class="competence__niveau">75 %</span></span>
+          <span class="jauge" aria-hidden="true">
+            <span class="jauge__remplissage niveau-75"></span>
+          </span>
+        </li>
+        <li class="competence">
+          <span class="competence__nom">Responsive design <span class="competence__niveau">80 %</span></span>
+          <span class="jauge" aria-hidden="true">
+            <span class="jauge__remplissage niveau-80"></span>
+          </span>
+        </li>
+        <li class="competence">
+          <span class="competence__nom">Git &amp; GitHub <span class="competence__niveau">70 %</span></span>
+          <span class="jauge" aria-hidden="true">
+            <span class="jauge__remplissage niveau-70"></span>
+          </span>
+        </li>
+        <li class="competence">
+          <span class="competence__nom">Travail en équipe <span class="competence__niveau">85 %</span></span>
+          <span class="jauge" aria-hidden="true">
+            <span class="jauge__remplissage niveau-85"></span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="projets" aria-labelledby="titre-projets">
+      <h2 id="titre-projets">Projets</h2>
+      <ul class="grille-projets">
+        <li>
+          <article class="carte-projet">
+            <h3>Restaurant « Dar El Warda »</h3>
+            <p>Site vitrine responsive avec carte en Grid, menu hamburger et formulaire de réservation validé en JavaScript.</p>
+            <a href="../restaurant/index.html">Voir le projet</a>
+          </article>
+        </li>
+        <li>
+          <article class="carte-projet">
+            <h3>To-Do List</h3>
+            <p>Application de tâches avec filtres actives / terminées et sauvegarde dans localStorage.</p>
+            <a href="../todo-list/index.html">Voir le projet</a>
+          </article>
+        </li>
+        <li>
+          <article class="carte-projet">
+            <h3>Convertisseur d’unités</h3>
+            <p>Conversion de longueur, de masse et de température avec inversion des unités et gestion des erreurs.</p>
+            <a href="../convertisseur/index.html">Voir le projet</a>
+          </article>
+        </li>
+        <li>
+          <article class="carte-projet">
+            <h3>Pierre, feuille, ciseaux</h3>
+            <p>Jeu contre l’ordinateur avec scores, historique des manches et première équipe à 5 points.</p>
+            <a href="../pierre-feuille-ciseaux/index.html">Voir le projet</a>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="titre-contact">
+      <h2 id="titre-contact">Contact</h2>
+      <p class="section__intro">Vous pouvez aussi m’écrire à <a href="mailto:mohamedamin.mekni@esen.tn">mohamedamin.mekni@esen.tn</a>.</p>
+      <form class="formulaire" id="formulaire-contact" novalidate>
+        <p class="champ">
+          <label for="nom">Nom complet</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required aria-describedby="erreur-nom">
+          <span class="erreur" id="erreur-nom" role="alert"></span>
+        </p>
+        <p class="champ">
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="erreur-email">
+          <span class="erreur" id="erreur-email" role="alert"></span>
+        </p>
+        <p class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="erreur-message"></textarea>
+          <span class="erreur" id="erreur-message" role="alert"></span>
+        </p>
+        <p>
+          <button class="bouton" type="submit">Envoyer le message</button>
+        </p>
+        <p class="confirmation" id="confirmation" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <a class="retour-haut" id="retour-haut" href="#accueil" aria-label="Retour en haut de la page" title="Retour en haut">↑</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
